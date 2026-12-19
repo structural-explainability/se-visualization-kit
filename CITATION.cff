@@ -1,0 +1,41 @@
+# ============================================================
+# CITATION.cff (How to cite this project)
+# ============================================================
+# REQ.UNIVERSAL: Professional open projects SHOULD include this file.
+# May reference upstream dependencies, but must not refer to downstream.
+# USAGE: See https://citation-file-format.github.io/ for details.
+# check with:
+# uvx cffconvert --validate
+
+cff-version: "1.2.0"
+message: "If you use this work, please cite it using the metadata in CITATION.cff."
+type: software
+
+title: "SE Visualization Kit"
+version: "0.1.0"
+date-released: "2026-12-19"
+
+authors:
+  - family-names: Case
+    given-names: Denise M.
+    orcid: "https://orcid.org/0000-0001-6165-7389"
+    affiliation: "Northwest Missouri State University, School of Computer Science and Information Systems, Maryville, MO, USA"
+
+repository-code: "https://github.com/structural-explainability/se-visualization-kit"
+url: "https://github.com/structural-explainability/se-visualization-kit"
+
+license: MIT
+
+abstract: >
+  Reusable interactive visualizations for investigating structural relationships, evidence, correspondence, assumptions, and change.
+  The SE Visualization Kit is intended to help researchers and domain
+  professionals explore domain-provided evidence through accessible
+  comparative views and trace findings to their sources.
+
+keywords:
+  - structural-explainability
+  - interactive-visualization
+  - evidence
+  - provenance
+  - correspondence
+  - python
