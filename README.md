@@ -1,6 +1,22 @@
 # SE Visualization Kit
 
-Reusable interactive visualizations for investigating structural relationships, evidence, correspondence, assumptions, and change.
+[![PyPI](https://img.shields.io/pypi/v/se-visualization-kit?logo=pypi&label=pypi)](https://pypi.org/project/se-visualization-kit/)
+[![Docs Site](https://img.shields.io/badge/docs-site-blue?logo=github)](https://structural-explainability.github.io/se-visualization-kit/)
+[![Repo](https://img.shields.io/badge/repo-GitHub-black?logo=github)](https://github.com/structural-explainability/se-visualization-kit)
+[![Python versions](https://img.shields.io/pypi/pyversions/se-visualization-kit?logo=python)](https://pypi.org/project/se-visualization-kit/)
+[![uv managed](https://img.shields.io/badge/uv-managed-DE5FE9?logo=uv)](https://docs.astral.sh/uv/)
+[![ty type checked](https://img.shields.io/badge/ty-type_checked-DE5FE9)](https://docs.astral.sh/ty/)
+[![Zensical docs](https://img.shields.io/badge/Zensical-docs-blue)](https://zensical.org/)
+[![License](https://img.shields.io/badge/license-MIT-yellow.svg)](https://github.com/structural-explainability/se-visualization-kit/blob/main/LICENSE)
+
+[![CI](https://github.com/structural-explainability/se-visualization-kit/actions/workflows/ci-python-zensical.yml/badge.svg?branch=main)](https://github.com/structural-explainability/se-visualization-kit/actions/workflows/ci-python-zensical.yml)
+[![Docs-Deploy](https://github.com/structural-explainability/se-visualization-kit/actions/workflows/deploy-zensical.yml/badge.svg?branch=main)](https://github.com/structural-explainability/se-visualization-kit/actions/workflows/deploy-zensical.yml)
+[![Release](https://github.com/structural-explainability/se-visualization-kit/actions/workflows/release-pypi.yml/badge.svg)](https://github.com/structural-explainability/se-visualization-kit/actions/workflows/release-pypi.yml)
+[![Links](https://github.com/structural-explainability/se-visualization-kit/actions/workflows/links.yml/badge.svg?branch=main)](https://github.com/structural-explainability/se-visualization-kit/actions/workflows/links.yml)
+[![Dependabot](https://img.shields.io/badge/Dependabot-enabled-brightgreen.svg)](https://github.com/structural-explainability/se-visualization-kit/security)
+
+> Reusable interactive visualizations for investigating structural
+> relationships, evidence, correspondence, assumptions, and change.
 
 SE Visualization Kit is a Python toolkit in development for [Structural Explainability](https://github.com/structural-explainability).
 It aims to help researchers and domain professionals explore how relationships affect outcomes without requiring expertise in the underlying mathematics.
