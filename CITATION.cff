@@ -24,7 +24,7 @@ authors:
 repository-code: "https://github.com/structural-explainability/se-visualization-kit"
 url: "https://github.com/structural-explainability/se-visualization-kit"
 
-license: MIT
+license: Apache-2.0
 
 abstract: >
   Reusable interactive visualizations for investigating structural relationships, evidence, correspondence, assumptions, and change.
