@@ -54,6 +54,7 @@ On Windows, tool updates and Markdown checks are recommended.
 ```shell
 git update-git-for-windows
 uv self update
+$env:GITHUB_TOKEN = gh auth token
 uvx pup-clean@latest
 uvx pup-clean@latest --delete
 npx markdownlint-cli2 --fix
@@ -69,6 +70,8 @@ The resulting GitHub configuration requires a security audit.
 Informational/ignored and some suppressed are fine.
 
 ```shell
+$env:GITHUB_TOKEN = gh auth token
+uvx pup-up@latest --write
 uvx gha-tools@latest autoupdate --pin=all -s specific --write .github/workflows
 uvx zizmor@latest .github/
 ```
@@ -78,9 +81,10 @@ On macOS and Linux, the setup command is `bash sit.sh`.
 
 ```shell
 ./rel.ps1
-./sit.ps1
+uvx pup-sit@latest
 uvx cffconvert --validate
 uvx --with packaging validate-pyproject pyproject.toml
+uvx pup-check@latest
 uvx se-manifest-schema validate-manifest --strict
 ```
 
@@ -102,10 +106,26 @@ git push -u origin main
 ```
 
 The GitHub Actions runs must succeed before tagging.
+The following commands are the equivalent of:
 
 ```shell
-git tag vX.Y.Z -m "X.Y.Z"
-git push origin vX.Y.Z
+# git tag vX.Y.Z -m "X.Y.Z"
+# git push origin vX.Y.Z
+```
+
+```shell
+uvx pup-check@latest
+if ($LASTEXITCODE -ne 0) { throw "Repository validation failed" }
+
+$version = uv run --no-sync python -c "import tomllib; print(tomllib.load(open('pyproject.toml', 'rb'))['tool']['hatch']['version']['fallback-version'])"
+if ($LASTEXITCODE -ne 0 -or -not $version) { throw "Cannot read project version" }
+
+$tag = "v$version"
+
+git tag -a $tag -m $version
+if ($LASTEXITCODE -ne 0) { throw "Tag creation failed" }
+
+git push origin $tag
 ```
 
 ### Task 4. After tagging, verify tag consistency
